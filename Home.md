@@ -47,6 +47,12 @@
 
 ![View All Photos](https://github.com/zlatilov96/Gallery-Project-with-PHP-SQL/blob/master/Image%2008%20-%20View%20All%20Photos.png)
 
+- Database Tables - The project consists of 3 database tables - "admins", "gallery" and "user". When a guest of the website creates a new account, his / her data is saved into the "user" table. When the user inserts a new photo into the gallery, the data is saved under the "gallery" table.
+
+![Database Tables](https://github.com/zlatilov96/Gallery-Project-with-PHP-SQL/blob/master/Image%2010%20-%20Database%20Tables.png)
+
+![Gallery Table](https://github.com/zlatilov96/Gallery-Project-with-PHP-SQL/blob/master/Image%2011%20-%20Database%20Results.png)
+
 ### Additional Information:
 
 **All the images used for this project are free of copyright under Creative Commons CC0. They can be used for anything you like, even for commercial use.**
